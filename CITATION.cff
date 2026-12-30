@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: pwlf
+abstract: "Fit a continuous piecewise linear function to data: the best breakpoints for a given number of lines, found by dynamic programming, not by a random search"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/pwlf
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
